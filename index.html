@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        @view-transition {
+            navigation: auto;
+        }
+    </style>
+
+    <title>Projekt</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header id = "top">
+        <button onclick="toggleMenu()" class="menuButton">&equiv;</button>
+        <h1>Trips to central Asia</h1>
+        <nav onclick="toggleMenu()" class="myNav">
+            <a href="index.html">home</a>
+            <a href="about.html">about-us</a>
+            
+        </nav>
+    </header>
+    <main>
+        
+        <a href="altai.html" class="card box1">
+            <div class="imgBox">
+                <img src="altai mountains.jpg" 
+                     alt=""
+                     style="view-transition-name: altai-image;">
+            </div>
+            <p>Altai republic 7 days</p>
+        </a>
+        
+        
+        <a href="georgia.html" class="card box2">
+            <div class="imgBox">
+        <img src="georgian_caucasus.jpg"
+             alt=""
+             style="view-transition-name: georgia-image;">
+            </div>
+            <p>Georgia 10 days</p>
+        </a>
+
+
+        <a href="turkey.html" class="card box3">
+            <div class="imgBox">
+                <img src="agri_dagi.jpg"
+                     alt="" 
+                     style="view-transition-name: turkey-image;">
+            </div>
+            <p>Turkey 5 days</p>
+        </a>
+
+
+        <a href="kyrgyzstan.html" class="card box4">
+            <div class="imgBox">
+                <img src="issyk-kul-horses.jpg"
+                     alt=""
+                     style="view-transition-name: kyrgyzstan-image;">
+            </div>
+            <p>Kyrgyzstan 6 days</p>
+        </a>
+
+
+        <a href="kazakhstan.html" class="card box5">
+            <div class="imgBox">
+                <img src="kazakhstan.jpg"
+                     alt=""
+                     style="view-transition-name: kazakhstan-image;">
+            </div>
+            <p>Kazakstan 17 days</p>
+        </a>
+
+
+        <a href="china.html" class="card box6">
+            <div class="imgBox">
+                <img src="xinjiang-scenery.webp"
+                     alt=""
+                     style="view-transition-name: china-image;">
+            </div>
+            <p>China 5 days</p>
+        </a>
+    </main>
+    <footer>
+         <h3>Contact information</h3>
+        <p>Office:  +998712544101</p>
+        <p>Whatsapp:  +998947770205</p>
+        <p>Tel:  +998947770205</p>
+        <p>Email:  info@discover-LostAsia.com</p>
+        <a href="#top">back to top</a>
+    </footer>
+    <script>
+
+    function toggleMenu(){
+        document.querySelector("nav").classList.toggle("hidden")
+    }
+
+</script>
+</body>
+</html>

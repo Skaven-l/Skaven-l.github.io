@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main, header, footer, .card{
+    border: 1px solid black;
+    font-family: system-ui;
+    padding: 2%;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header, footer{
+    background-color: rgb(253, 226, 203);
+}
+
+
+a:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+nav a, footer a{
+    text-decoration: none;
+    color: cornflowerblue;
+}
+
+main a{
+    text-decoration: none;
+    color: black; 
+}
+
+footer a{
+    display: block;
+}
+
+main{
+    display: grid;
+    gap: 10px;
+    
+}
+
+.hidden{
+    display: none;
+}
+
+header{
+    place-items: center;
+}
+
+
+img{
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+.imgBox{
+    overflow: hidden;
+    flex: 1;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.imgBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 1/7 för att få 6 columner och bli delbart med 6 (2 och 3)
+7 är hur många "ligner" som behövs för att göra antal boxar, 
+6 kolumner behöver då 7 ligner och därför är det 1/7 */
+.box1{
+    grid-column: 1/7;
+}
+
+.box2, .box3{
+    grid-column: span 3;
+}
+
+.box4, .box5, .box6{
+    grid-column: span 2;
+}
+/* start of transitions */
+
+@view-transition{
+    navigation: auto;
+}
+/* Transition between Home and about */
+::view-transition-group(root){
+    animation-duration: 0.8s;
+    animation-timing-function: ease;
+}
+
+::view-transition-old(root){
+    animation-name: slide-out;
+}
+::view-transition-new(root){
+    animation-name: slide-in;
+}
+
+
+/* remplace "root" by "page-content",
+to be able to transition only a specific content
+such as main */
+/* main{
+    view-transition-name: page-content;
+} */
+
+
+/* Groups for main > img transitions */
+::view-transition-group(altai-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+::view-transition-group(georgia-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+::view-transition-group(turkey-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+::view-transition-group(kyrgyzstan-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+::view-transition-group(kazakhstan-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+::view-transition-group(china-image) {
+    animation-duration: 1s;
+    animation-timing-function: ease;
+}
+
+
+
+
+/* Homepage */
+.box1 img {
+    view-transition-name: altai-image;
+}
+
+.box2 img {
+    view-transition-name: georgia-image;
+}
+
+.box3 img {
+    view-transition-name: turkey-image;
+}
+
+.box4 img {
+    view-transition-name: kyrgyzstan-image;
+}
+
+.box5 img {
+    view-transition-name: kazakhstan-image;
+}
+
+.box6 img {
+    view-transition-name: china-image;
+}
+
+
+
+/* Trip page */
+.altai-transition {
+    view-transition-name: altai-image;
+}
+
+.georgia-transition {
+    view-transition-name: georgia-image;
+}
+
+.turkey-transition {
+    view-transition-name: turkey-image;
+}
+
+.kyrgyzstan-transition {
+    view-transition-name: kyrgyzstan-image;
+}
+
+.kazakhstan-transition {
+    view-transition-name: kazakhstan-image;
+}
+
+.china-transition {
+    view-transition-name: china-image;
+}
+
+
+
+
+@keyframes slide-out{
+    to{
+        translate: -100vw;
+    }
+}
+@keyframes slide-in{
+    from{
+        translate: 100vw;
+    }
+}
+
+
+
+
+@media(min-width: 600px) {
+    nav.myNav{ 
+        place-items: center;
+    }
+
+    .menuButton{
+        display: none;
+    }
+
+    main{
+    grid-template-columns: repeat(6, 1fr);    
+    }
+}
