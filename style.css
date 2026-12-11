@@ -229,4 +229,8 @@ such as main */
     main{
     grid-template-columns: repeat(6, 1fr);    
     }
+
+     main.destination {
+        grid-template-columns: 1fr;
+    }
 }
