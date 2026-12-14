@@ -40,7 +40,7 @@ footer a{
 main{
     display: grid;
     gap: 10px;
-    
+    background-color: #FFFCF8;
 }
 
 .hidden{
@@ -66,6 +66,7 @@ img{
     display: flex;
     flex-direction: column;
     height: 100%;
+    background-color: rgb(240, 239, 238);
 }
 .imgBox img {
     width: 100%;
