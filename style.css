@@ -67,6 +67,7 @@ img{
     flex-direction: column;
     height: 100%;
     background-color: rgb(240, 239, 238);
+    text-align: center;
 }
 .imgBox img {
     width: 100%;
